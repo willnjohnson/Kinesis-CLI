@@ -342,7 +342,7 @@ Usage:
   kinesis-cli -i VIDEO_ID_OR_URL      Get video metadata
 
 Examples:
-  kinesis-cli -s "Rust porogramming"
+  kinesis-cli -s "Rust programming"
   kinesis-cli -l https://www.youtube.com/playlist?list=PLO5VPQH6OWdXR8NlZt0jRbC39W_IyzS-v
   kinesis-cli -l PLO5VPQH6OWdXR8NlZt0jRbC39W_IyzS-v
   kinesis-cli -c @MrBeast
